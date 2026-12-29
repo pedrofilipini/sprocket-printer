@@ -95,3 +95,7 @@ python tests/test_app.py
 Shared as is, with no further development planned.
 
 This is an independent project. It is not made, endorsed or supported by HP. HP and Sprocket are trademarks of their owners.
+
+## License
+
+[MIT](LICENSE)
